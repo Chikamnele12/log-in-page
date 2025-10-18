@@ -1,0 +1,107 @@
+/* ===== Global Styles ===== */
+body {
+    background: url('/images/nature-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* ===== Overlay Card ===== */
+.overlay {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: 2.5rem;
+    width: 400px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+    animation: fadeInUp 1s ease forwards;
+    transform: translateY(30px);
+    opacity: 0;
+}
+
+/* ===== Logo ===== */
+.logo {
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto;
+    animation: fadeIn 1.2s ease;
+}
+
+/* ===== Headings ===== */
+h2, h3 {
+    font-weight: 600;
+    text-align: center;
+    color: #2e8b57;
+    margin-bottom: 1rem;
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+    background-color: #2e8b57;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.btn-primary:hover {
+    background-color: #256d46;
+    transform: scale(1.03);
+}
+
+.btn-success {
+    background-color: #4caf50;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.btn-success:hover {
+    background-color: #3e8e41;
+    transform: scale(1.03);
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.btn-warning:hover {
+    background-color: #e0a800;
+    transform: scale(1.03);
+}
+
+/* ===== Links ===== */
+a {
+    color: #2e8b57;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Fade-In Animations ===== */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 500px) {
+    .overlay {
+        width: 90%;
+        padding: 1.5rem;
+    }
+}
